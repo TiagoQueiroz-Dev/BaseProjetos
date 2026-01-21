@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "+9ymOQRIbOA=",
+  "success": true,
+  "projectFilePath": "C:\\Estudos\\Projetos\\BaseProjetos\\EstudosSolution.BaseProjetos\\Source\\EstudosSolution.BaseProjetos.Domain\\EstudosSolution.BaseProjetos.Domain.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Tiago Queiroz\\.nuget\\packages\\nlog\\6.0.7\\nlog.6.0.7.nupkg.sha512"
+  ],
+  "logs": []
+}
